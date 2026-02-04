@@ -1,0 +1,17 @@
+# .clang-format
+Language: Cpp
+BasedOnStyle: Google
+IndentWidth: 3
+TabWidth: 3
+UseTab: Never
+ColumnLimit: 100
+SortIncludes: true
+ReflowComments: true
+AllowShortIfStatementsOnASingleLine: false
+AllowShortLoopsOnASingleLine: false
+AccessModifierOffset: -4
+BreakBeforeBraces: Custom
+BraceWrapping:
+  BeforeCatch: true
+  BeforeElse: true
+  BeforeWhile: true
